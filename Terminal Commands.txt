@@ -1,0 +1,16 @@
+cd
+cp
+ls
+mkdir
+mv
+rm
+rmdir
+...
+
+ls = list all the files in the folder.
+mv = used to move a file's content to another file. ex - mv hello hello.c
+cd = change directory use to go inside a folder or exit out of it.
+mkdir = make a folder or make directory.
+rm = remove
+rmdir = remove directory
+cp = copy
